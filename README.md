@@ -15,7 +15,7 @@ Clientes, veículos, orçamentos, ordens de serviço, estoque, equipe, contas e 
 
 [![Acessar o sistema](https://img.shields.io/badge/▶_Acessar_o_sistema-online-FF7A1A?style=for-the-badge)](https://github.com/wandersondfarias)
 
-**🔗 Link do sistema:** https://wandersondfarias.github.io/NOME-DO-REPOSITORIO/
+**🔗 Link do sistema:** https://github.com/wandersondfarias
 
 <br>
 
